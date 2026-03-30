@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Product list with cart</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="page">
+    <main class="container">
+      <section class="content">
+        <h1>Desserts</h1>
+
+        <div class="desserts">
+          <!--waffle-->
+          <div class="product" data-name="Waffle with Berries" data-price="6.50">
+            <div class="image">
+              <img class="resim" src="assets/images/image-waffle-desktop.jpg" alt="Waffle" />
+              <button class="btn-add" type="button">
+                <img class="btn-icon" src="assets/images/icon-add-to-cart.svg" alt="" aria-hidden="true">
+                Add to Cart
+              </button>
+
+              <div class="qty hidden" aria-label="Quantity">
+                <button class="qty-btn dec" type="button">
+                  <img src="assets/images/icon-decrement-quantity.svg" alt="">
+                </button>
+                <span class="qty-value">1</span>
+                <button class="qty-btn inc" type="button">
+                  <img src="assets/images/icon-increment-quantity.svg" alt="">
+                </button>
+              </div>
+            </div>
+
+            <div class="discription">
+              <p class="name">Waffle</p>
+              <p class="title">Waffle with Berries</p>
+              <p class="price">$6.50</p>
+            </div>
+          </div>
+
+          <!--creme brule-->
+          <div class="product" data-name="Vanilla Bean Crème Brûlée" data-price="7.00">
+            <div class="image">
+              <img class="resim" src="assets/images/image-creme-brulee-desktop.jpg" alt="Creme Brulee" />
+
+              <button class="btn-add" type="button">
+                <img class="btn-icon" src="assets/images/icon-add-to-cart.svg" alt="" aria-hidden="true">
+                Add to Cart
+              </button>
+
+              <div class="qty hidden" aria-label="Quantity">
+                <button class="qty-btn dec" type="button">
+                  <img src="assets/images/icon-decrement-quantity.svg" alt="">
+                </button>
+                <span class="qty-value">1</span>
+                <button class="qty-btn inc" type="button">
+                  <img src="assets/images/icon-increment-quantity.svg" alt="">
+                </button>
+              </div>
+            </div>
+
+            <div class="discription">
+              <p class="name">Crème Brûlée</p>
+              <p class="title">Vanilla Bean Crème Brûlée</p>
+              <p class="price">$7.00</p>
+            </div>
+          </div>
+
+          <!--macaron-->
+          <div class="product" data-name="Macaron Mix of Five" data-price="8.00">
+            <div class="image">
+              <img class="resim" src="assets/images/image-macaron-desktop.jpg" alt="Macaron" />
+
+              <button class="btn-add" type="button">
+                <img class="btn-icon" src="assets/images/icon-add-to-cart.svg" alt="" aria-hidden="true">
+                Add to Cart
+              </button>
+
+              <div class="qty hidden" aria-label="Quantity">
+                <button class="qty-btn dec" type="button">
+                  <img src="assets/images/icon-decrement-quantity.svg" alt="">
+                </button>
+                <span class="qty-value">1</span>
+                <button class="qty-btn inc" type="button">
+                  <img src="assets/images/icon-increment-quantity.svg" alt="">
+                </button>
+              </div>
+            </div>
+
+            <div class="discription">
+              <p class="name">Macaron</p>
+              <p class="title">Macaron Mix of Five</p>
+              <p class="price">$8.00</p>
+            </div>
+          </div>
+
+          <!--tiramisu-->
+          <div class="product" data-name="Classic Tiramisu" data-price="5.50">
+            <div class="image">
+              <img class="resim" src="assets/images/image-tiramisu-desktop.jpg" alt="Tiramisu" />
+
+              <button class="btn-add" type="button">
+                <img class="btn-icon" src="assets/images/icon-add-to-cart.svg" alt="" aria-hidden="true">
+                Add to Cart
+              </button>
+
+              <div class="qty hidden" aria-label="Quantity">
+                <button class="qty-btn dec" type="button">
+                  <img src="assets/images/icon-decrement-quantity.svg" alt="">
+                </button>
+                <span class="qty-value">1</span>
+                <button class="qty-btn inc" type="button">
+                  <img src="assets/images/icon-increment-quantity.svg" alt="">
+                </button>
+              </div>
+            </div>
+
+            <div class="discription">
+              <p class="name">Tiramisu</p>
+              <p class="title">Classic Tiramisu</p>
+              <p class="price">$5.50</p>
+            </div>
+          </div>
+
+          <!--baklava-->
+          <div class="product" data-name="Pistachio Baklava" data-price="4.00">
+            <div class="image">
+              <img class="resim" src="assets/images/image-baklava-desktop.jpg" alt="Baklava" />
+
+              <button class="btn-add" type="button">
+                <img class="btn-icon" src="assets/images/icon-add-to-cart.svg" alt="" aria-hidden="true">
+                Add to Cart
+              </button>
+
+              <div class="qty hidden" aria-label="Quantity">
+                <button class="qty-btn dec" type="button">
+                  <img src="assets/images/icon-decrement-quantity.svg" alt="">
+                </button>
+                <span class="qty-value">1</span>
+                <button class="qty-btn inc" type="button">
+                  <img src="assets/images/icon-increment-quantity.svg" alt="">
+                </button>
+              </div>
+            </div>
+
+            <div class="discription">
+              <p class="name">Baklava</p>
+              <p class="title">Pistachio Baklava</p>
+              <p class="price">$4.00</p>
+            </div>
+          </div>
+
+          <!--pie-->
+          <div class="product" data-name="Lemon Meringue Pie" data-price="5.00">
+            <div class="image">
+              <img class="resim" src="assets/images/image-meringue-desktop.jpg" alt="Pie" />
+
+              <button class="btn-add" type="button">
+                <img class="btn-icon" src="assets/images/icon-add-to-cart.svg" alt="" aria-hidden="true">
+                Add to Cart
+              </button>
+
+              <div class="qty hidden" aria-label="Quantity">
+                <button class="qty-btn dec" type="button">
+                  <img src="assets/images/icon-decrement-quantity.svg" alt="">
+                </button>
+                <span class="qty-value">1</span>
+                <button class="qty-btn inc" type="button">
+                  <img src="assets/images/icon-increment-quantity.svg" alt="">
+                </button>
+              </div>
+            </div>
+
+            <div class="discription">
+              <p class="name">Pie</p>
+              <p class="title">Lemon Meringue Pie</p>
+              <p class="price">$5.00</p>
+            </div>
+          </div>
+
+          <!--cake-->
+          <div class="product" data-name="Red Velvet Cake" data-price="4.50">
+            <div class="image">
+              <img class="resim" src="assets/images/image-cake-desktop.jpg" alt="Cake" />
+
+              <button class="btn-add" type="button">
+                <img class="btn-icon" src="assets/images/icon-add-to-cart.svg" alt="" aria-hidden="true">
+                Add to Cart
+              </button>
+
+              <div class="qty hidden" aria-label="Quantity">
+                <button class="qty-btn dec" type="button">
+                  <img src="assets/images/icon-decrement-quantity.svg" alt="">
+                </button>
+                <span class="qty-value">1</span>
+                <button class="qty-btn inc" type="button">
+                  <img src="assets/images/icon-increment-quantity.svg" alt="">
+                </button>
+              </div>
+            </div>
+
+            <div class="discription">
+              <p class="name">Cake</p>
+              <p class="title">Red Velvet Cake</p>
+              <p class="price">$4.50</p>
+            </div>
+          </div>
+
+          <!--brownie-->
+          <div class="product" data-name="Salted Caramel Brownie" data-price="4.50">
+            <div class="image">
+              <img class="resim" src="assets/images/image-brownie-desktop.jpg" alt="Brownie" />
+
+              <button class="btn-add" type="button">
+                <img class="btn-icon" src="assets/images/icon-add-to-cart.svg" alt="" aria-hidden="true">
+                Add to Cart
+              </button>
+
+              <div class="qty hidden" aria-label="Quantity">
+                <button class="qty-btn dec" type="button">
+                  <img src="assets/images/icon-decrement-quantity.svg" alt="">
+                </button>
+                <span class="qty-value">1</span>
+                <button class="qty-btn inc" type="button">
+                  <img src="assets/images/icon-increment-quantity.svg" alt="">
+                </button>
+              </div>
+            </div>
+
+            <div class="discription">
+              <p class="name">Brownie</p>
+              <p class="title">Salted Caramel Brownie</p>
+              <p class="price">$4.50</p>
+            </div>
+          </div>
+
+          <!--panna cotta-->
+          <div class="product" data-name="Vanilla Panna Cotta" data-price="6.50">
+            <div class="image">
+              <img class="resim" src="assets/images/image-panna-cotta-desktop.jpg" alt="Panna Cotta" />
+
+              <button class="btn-add" type="button">
+                <img class="btn-icon" src="assets/images/icon-add-to-cart.svg" alt="" aria-hidden="true">
+                Add to Cart
+              </button>
+
+              <div class="qty hidden" aria-label="Quantity">
+                <button class="qty-btn dec" type="button">
+                  <img src="assets/images/icon-decrement-quantity.svg" alt="">
+                </button>
+                <span class="qty-value">1</span>
+                <button class="qty-btn inc" type="button">
+                  <img src="assets/images/icon-increment-quantity.svg" alt="">
+                </button>
+              </div>
+            </div>
+
+            <div class="discription">
+              <p class="name">Panna Cotta</p>
+              <p class="title">Vanilla Panna Cotta</p>
+              <p class="price">$6.50</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CART (ASIDE içinde SADECE cart elemanları kalır) -->
+      <aside class="cartDiv">
+        <h3>Your Cart <span class="cart-count">(0)</span></h3>
+
+        <div class="cart-list" aria-live="polite"></div>
+
+        <!-- Sepet boş görünümü -->
+        <div class="cart-footer-empty">
+          <img class="empty" src="assets/images/illustration-empty-cart.svg" alt="">
+          <p>You added items will appear here</p>
+        </div>
+
+        <!-- Sepet dolu görünümü (JS açıp kapatacak) -->
+        <div class="cart-footer hidden">
+          <div class="cart-total-row">
+            <span>Order Total</span>
+            <strong class="cart-total">$0.00</strong>
+          </div>
+
+          <div class="carbon">
+            <p>
+              <img class="carbon" src="assets/images/icon-carbon-neutral.svg" alt="">
+              This is a 𝗰𝗮𝗿𝗯𝗼𝗻 𝗻𝗲𝘂𝘁𝗿𝗮𝗹 delivery
+            </p>
+          </div>
+
+          <button class="confirm-btn" type="button">Confirm Order</button>
+        </div>
+      </aside>
+    </main>
+  </div>
+  <!-- modal -->
+  <div class="overlay hidden" id="confirmOverlay">
+    <div class="confirm-modal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+      <button class="close-modal" id="closeConfirm" type="button" aria-label="Close">×</button>
+
+
+      <div class="confirm-icon" aria-hidden="true"></div>
+
+      <img src="assets/images/icon-order-confirmed.svg" alt="">
+
+      <h2 id="confirmTitle">Order Confirmed</h2>
+      <p>We hope you enjoy your food!</p>
+
+      <div class="confirmed-box">
+        <div class="confirmed-list" id="confirmedList"></div>
+
+        <div class="confirmed-total-row">
+          <span>Order Total</span>
+          <strong id="confirmedTotal">$0.00</strong>
+        </div>
+      </div>
+
+      <button class="start-new-btn" id="startNewOrder" type="button">
+        Start New Order
+      </button>
+    </div>
+  </div>
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="https://www.frontendmentor.io/profile/mnevveryild">Münevver Yıldırım</a>.
+  </div>
+  <script src="app.js"></script>
+</body>
+
+</html>
